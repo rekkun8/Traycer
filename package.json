@@ -1,0 +1,19 @@
+{
+  "name": "planr",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "bin": {
+    "planr": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "inquirer": "^9.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  }
+}
